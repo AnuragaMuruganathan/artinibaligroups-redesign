@@ -1,0 +1,78 @@
+{
+  "site": "artinibaligroups",
+  "originalUrl": "https://artinibaligroups.com/",
+  "originalDomain": "artinibaligroups.com",
+  "siteType": "single-page",
+  "industry": "hotel-group",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "fonts": {
+    "logoFont": "Allura (logo wordmark image) + Open Sans (logo tagline, menu)",
+    "allowed": [
+      "Open Sans"
+    ],
+    "maxFamilies": 1
+  },
+  "colours": {
+    "brand": [
+      "#BD9035",
+      "#141414"
+    ],
+    "maxBrandColours": 2
+  },
+  "header": {
+    "behaviour": "sticky",
+    "navMinPx": 16
+  },
+  "layout": {
+    "maxSideMarginPx": 64,
+    "maxSectionPaddingPx": 96,
+    "maxFooterVh": 0.4,
+    "footerFitsWithLastSection": true,
+    "sectionsFitOneScreen": true,
+    "exemptSelectors": [
+      "#gallery-grid",
+      "#article-body"
+    ]
+  },
+  "content": {
+    "copy": "short",
+    "allowEyebrows": false,
+    "allowNumberLabels": false
+  },
+  "motion": {
+    "scrollAnimations": "rich",
+    "allowPinnedSections": false,
+    "allowCursorEffects": false,
+    "heroVideoControls": false
+  },
+  "images": {
+    "allowGeneratedImages": false
+  },
+  "design": {
+    "primary": "#101 Luxury Editorial",
+    "supporting": [
+      "#11 Dark Luxury"
+    ],
+    "layout": [
+      "Alternating light/dark open bands",
+      "Photo collage + facts",
+      "Card rows and 3x2 labelled photo grid"
+    ],
+    "interaction": [
+      "#72 Scroll-Triggered Animation Design",
+      "#71 Micro-interaction-Driven UI"
+    ]
+  },
+  "notes": [
+    "User: no play/pause buttons, no numbers on slideshows",
+    "next.config images.unoptimized true; images pre-sized to 800/1600 webp",
+    "2026-12-11: user asked for the menu font (Open Sans) across the whole site; two-tone headings (second line gold); rounded tiles (14px) with 8-14px gaps, after whensoulsalign / theayurhub / kundalinitantrayoga redesign references (layout only).",
+    "2026-12-12: user said the site looked 'clumsy, like a poster'. Rebuilt site-wide after the team's redesign references (bhuwanaubudhotel, jellyfishvillasbali, sukhavatibali, ayurvedagrambali…): sections alternate light (paper/cream) and dark bands with padding, text sits on the band (no big text panels), photos are rounded cards. Keep this; avoid screen-filling tile mosaics.",
+    "2026-12-12: user asked for a single-page site. Stay pages became the Rooms section (tabs per stay, selected by data-stay links); gallery became a section with filter tabs + lightbox; journal stories open in an in-page reader. Old URLs redirect to their section (next.config redirects).",
+    "2026-12-12: miljofyrtarn.no used as animation inspiration. Hero photo closes into a rounded card on scroll, split headline, glass stay picker; About is a photo band with count-up facts and a glass card; two word-scatter interlude scenes (before Stays and Reviews) with floating photos; section entrances (rise/slide/stack/scatter) are scrubbed by scroll and settle for good once the section lands. No pinning (kept so menu landing and one-screen sections hold).",
+    "2026-12-12: user asked for animation on the interlude scenes. Scenes are now never settled: words converge on the way in and scatter on the way out, photos pop in, bob continuously (CSS) and rise away at their depth, and each photo drifts inside its frame. Works when scrolling back up.",
+    "2026-12-12: user asked to redesign the dark 'Kind words from our guests' interlude (floating photos crossed the words). It is now ColumnScene: words stacked left with a gold quote icon, three endless photo columns on the right in their own clipped lane (CSS loop, alternating directions) plus scroll drift. The cream 'Three stays, one Ubud' scene keeps the floating-photo design.",
+    "2026-12-12: user asked to redesign the cream 'Three stays, one Ubud' interlude too. It is now StaysScene: one-line headline, three arches (one per stay) that fan out from a stack into a row on scroll, each cross-fading through its stay's photos (CSS, no controls). The old floating-photo Scene component was removed."
+  ]
+}

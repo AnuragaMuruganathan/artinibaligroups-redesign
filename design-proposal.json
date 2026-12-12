@@ -1,0 +1,13 @@
+{
+  "site": "artinibaligroups",
+  "industry": "hotel-group",
+  "style": { "primary": "#101 Luxury Editorial", "supporting": ["#11 Dark Luxury"], "layout": ["#61 Magazine Grid Layout"], "interaction": ["#72 Scroll-Triggered Animation Design", "#71 Micro-interaction-Driven UI"] },
+  "fonts": ["Allura", "Open Sans"],
+  "palette": ["#BD9035", "#141414", "#F4ECDF"],
+  "hero": "full-bleed crossfading pool photos under a solid ink header, script headline bottom-left, three property tiles docked along the bottom edge",
+  "sections": ["crossfade hero with docked property tiles", "about mosaic with vision and mission tiles", "stays switcher: hover a property row to swap the large photo", "facilities photo bento 5-col", "two-row review marquee", "journal magazine spread", "faq accordion beside dusk photo", "three-property contact cards", "compact ink footer"],
+  "motifs": ["gold lotus mark from the logo, faint and static in empty ink tiles", "4px ink hairline gutters framing every tile like gallery mounts"],
+  "components": ["StaysSwitcher", "ReviewMarquee", "MosaicGrid", "BookPopover", "Lightbox"],
+  "header": "sticky solid ink, logo left, sentence-case menu, book popover",
+  "footer": "compact ink, logo + one link row + contact line"
+}
